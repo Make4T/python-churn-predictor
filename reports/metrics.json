@@ -1,0 +1,55 @@
+{
+  "players": 4687,
+  "churn_rate": 0.16129720503520376,
+  "test_size": 1172,
+  "selected_model": "logistic regression",
+  "threshold": 0.21803914504539954,
+  "precision": 0.3638814016172507,
+  "recall": 0.7142857142857143,
+  "confusion": [
+    [
+      747,
+      236
+    ],
+    [
+      54,
+      135
+    ]
+  ],
+  "results": [
+    {
+      "name": "baseline (majority class)",
+      "cv_roc_auc_mean": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "test_roc_auc": 0.5,
+      "test_pr_auc": 0.1612627986348123
+    },
+    {
+      "name": "logistic regression",
+      "cv_roc_auc_mean": 0.8311353935475418,
+      "cv_roc_auc_std": 0.012547565564651825,
+      "test_roc_auc": 0.8261234639668007,
+      "test_pr_auc": 0.4249983744456031
+    },
+    {
+      "name": "gradient boosting",
+      "cv_roc_auc_mean": 0.8032580648690736,
+      "cv_roc_auc_std": 0.013395952311501081,
+      "test_roc_auc": 0.812882494469473,
+      "test_pr_auc": 0.4083781271167645
+    }
+  ],
+  "importance": {
+    "total_minutes": 0.1478063588948635,
+    "active_days": 0.01766539101228834,
+    "avg_session_minutes": 0.01245983303460417,
+    "sessions": 0.0022868930549500843,
+    "coop_share": 0.0009735611210688055,
+    "low_oxygen_per_session": 0.000690306641476568,
+    "items_per_minute": 0.0005792924155081508,
+    "activity_trend": 0.0004474209713274252,
+    "deaths_per_hour": 8.9484194265535e-05,
+    "has_purchase": 1.4129083305100543e-05,
+    "days_since_last_session": -5.046101180383733e-05
+  }
+}
